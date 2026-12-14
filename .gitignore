@@ -1,0 +1,14 @@
+# Path of Building clone (its own git repo, ~800 MB, plus the patched luajit.exe)
+/pob/
+
+# Generated outputs
+/builds/_api/
+/builds/_reports/
+/classTreeUpdates/
+
+# IDE
+/.idea/
+*.iml
+
+# Claude Code local settings
+.claude/settings.local.json
